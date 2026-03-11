@@ -115,6 +115,8 @@ Things to try, roughly ordered by expected impact:
 - Drop noise features (noise_feature_1/2/3) — they only add overfitting
 - Identify and drop low-importance features
 - Try subsets: sentiment-only, price-only, economic-only, then combinations
+- Topic-specific sentiment features may be noisy — try dropping all 5 topic features
+- Price structure features (gap, intraday_range, close_to_high) may or may not help
 
 **Hyperparameters** (high impact):
 - Tune num_leaves (try 15, 31, 63, 127)
